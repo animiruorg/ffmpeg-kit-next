@@ -9,7 +9,7 @@ base {
 }
 
 def libName = "ffmpeg-kit-next"
-def libVersion = "1.0.0"
+def libVersion = "1.1.0"
 
 android {
     if (project.android.hasProperty("namespace")) {
